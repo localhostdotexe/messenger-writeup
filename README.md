@@ -113,7 +113,7 @@ bloodyAD --host dc01.sern.local -d sern.local -u svc_backup -p 'ibm.2000' get wr
 
 `WRITE` on `CN=File Management,OU=Groups`. If I can write the group's membership I can add myself and inherit whatever it reaches, and the group name is basically telling me it reaches the file server.
 
-## 6. Abusing GenericWrite
+## 6. Abusing AddSelf
 
 Add myself to the group and confirm it stuck.
 
